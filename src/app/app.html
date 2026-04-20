@@ -1,0 +1,31 @@
+<div class="page-shell">
+  <div class="hero-card">
+    <p class="eyebrow">Angular Lab Demo</p>
+    <h1>Multi-Environment Configuration</h1>
+    <p class="subtitle">
+      This demo reads values from Angular environment files and shows how TEST, UAT, and PROD can use different settings.
+    </p>
+
+    <div class="badge-row">
+      <span class="status-badge">Current: {{ env.envName }}</span>
+      <span class="status-badge">Production: {{ env.production }}</span>
+    </div>
+  </div>
+
+  <div class="info-grid">
+    <div class="info-card" *ngFor="let item of cards">
+      <p class="card-label">{{ item.label }}</p>
+      <p class="card-value">{{ item.value }}</p>
+    </div>
+  </div>
+
+  <div class="notes-card">
+    <h2>How to test</h2>
+    <ul>
+      <li><code>npm start</code> for development</li>
+      <li><code>npm run start:test</code> for TEST</li>
+      <li><code>npm run start:uat</code> for UAT</li>
+      <li><code>npm run start:prod</code> for PROD</li>
+    </ul>
+  </div>
+</div>
